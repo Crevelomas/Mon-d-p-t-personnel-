@@ -1,6 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:155E75&height=200&section=header&text=Bonjour%2C%20je%20suis%20Crevelomas%20%F0%9F%91%8B&fontSize=54&fontAlignY=32&desc=Bienvenue%20sur%20mon%20profil%20GitHub&descAlignY=55&descSize=18&animation=fadeIn" width="100%" alt="Banner" />
-
-<div align="center">
+<p align="center">
+  <img src="assets/crevelomas-github-banner.png"
+       width="100%"
+       alt="Crevelomas - Open Source">
+</p>
 
 # Crevelomas
 
